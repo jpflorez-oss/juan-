@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi App Tecnológica</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+
+<div class="contenedor-app">
+    <header class="mi-header">
+        <h1>Panel de Control</h1>
+    </header>
+    
+    <main class="contenido">
+        <p>Selecciona una opción para continuar:</p>
+        
+        <div class="grid-servicios">
+            <div class="card" id="btn-reportar">
+                <span class="icon">🚨</span>
+                <h3>Reportar Fallo</h3>
+            </div>
+            
+            <div class="card" id="btn-manual">
+                <span class="icon">📖</span>
+                <h3>Ver Manual</h3>
+            </div>
+        </div>
+
+        <section class="seccion-multimedia">
+            <h2>Galería y Video Informativo</h2>
+            
+            <div class="galeria-fotos">
+                <img src="https://png.pngtree.com/png-vector/20250623/ourmid/pngtree-cute-duck-meme-sticker-vector-illustration-png-image_16581842.png" alt="Pato meme 1" class="foto-item">
+                <img src="https://png.pngtree.com/png-vector/20250623/ourmid/pngtree-cute-duck-meme-sticker-vector-illustration-png-image_16581842.png" alt="Pato meme 2" class="foto-item">
+                <img src="https://png.pngtree.com/png-vector/20250623/ourmid/pngtree-cute-duck-meme-sticker-vector-illustration-png-image_16581842.png" alt="Pato meme 3" class="foto-item">
+            </div>
+
+            <div class="contenedor-video">
+                <iframe 
+                    width="100%" 
+                    height="315" 
+                    src="https://www.youtube.com/embed/Tf4pSSN_P3w" 
+                    title="YouTube video player" 
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                    allowfullscreen 
+                    class="video-item">
+                </iframe>
+            </div>
+        </section>
+        </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
